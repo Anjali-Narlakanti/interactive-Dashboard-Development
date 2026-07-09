@@ -1,0 +1,71 @@
+# Interactive Dashboard Development
+
+## Overview
+
+Interactive Dashboard Development is a data visualization project that converts raw business data into interactive dashboards. The dashboard provides real-time insights through charts, KPIs, filters, and graphs, enabling users to monitor performance and make informed business decisions.
+
+---
+
+## Features
+
+- Data Cleaning
+- KPI Dashboard
+- Interactive Charts
+- Filters & Slicers
+- Sales Analysis
+- Profit Analysis
+- Customer Analysis
+- Real-Time Dashboard
+
+---
+
+## Technologies Used
+
+- Python
+- Pandas
+- Plotly
+- Streamlit
+- Power BI
+- Tableau
+- Excel
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/yourusername/Interactive-Dashboard-Development.git
+```
+
+```bash
+cd Interactive-Dashboard-Development
+```
+
+```bash
+pip install -r requirements.txt
+```
+
+Run
+
+```bash
+streamlit run dashboard/app.py
+```
+
+---
+
+## Dashboard Includes
+
+- Total Sales
+- Total Profit
+- Orders
+- Customer Count
+- Region-wise Sales
+- Monthly Sales Trend
+- Category Analysis
+- Interactive Filters
+
+---
+
+## Author
+
+Anjali N
